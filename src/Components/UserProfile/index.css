@@ -1,0 +1,50 @@
+/* index.css */
+
+.user-card-container {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  border-radius: 12px;
+  /* Add a transition for smooth hover effects */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Add a separator line between items, but not for the last one */
+.user-card-container:not(:last-child) {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* A subtle hover effect to indicate interactivity */
+.user-card-container:hover {
+  background-color: #f8fafc;
+  transform: scale(1.02); /* Slightly enlarge the card on hover */
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  /* Add a subtle border to the avatar */
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.user-details-container {
+  margin-left: 16px; /* Increased margin for better spacing */
+}
+
+.user-name {
+  font-size: 18px;
+  color: #0f172a; /* Strong, but not pure black */
+  font-family: 'Roboto';
+  font-weight: 500; /* Medium weight is often cleaner than bold */
+  margin: 0;
+}
+
+.user-designation {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #64748b; /* A muted grey for secondary text */
+  margin-top: 4px;
+  margin-bottom: 0;
+}

@@ -1,0 +1,43 @@
+/* App.css */
+
+/* It's good practice to reset default browser styles and set a base font */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f0f2f5; /* A soft, modern background color */
+}
+
+.list-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Align to top */
+  min-height: 100vh;
+  padding: 40px 20px; /* Add some padding for breathing room */
+}
+
+.title {
+  font-family: 'Roboto';
+  font-size: 36px;
+  font-weight: 600;
+  color: #1e293b; /* A darker, softer blue-black */
+  margin-bottom: 40px;
+}
+
+/* Renamed from .user for clarity */
+.user-list-wrapper {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 500px; /* Set a max-width for better readability on large screens */
+  padding: 24px;
+  border-radius: 16px;
+  /* Replaced the harsh dotted border with a subtle shadow for depth */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Remove default padding and list style from the <ul> element */
+.user-list-wrapper ul {
+  padding-left: 0;
+  list-style-type: none;
+  margin: 0;
+}
